@@ -1,0 +1,584 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mestre das Tintas — A gente pinta com capricho | Orçamento grátis</title>
+  <meta name="description" content="Pintura residencial e comercial com obra limpa, prazo cumprido e preço justo. Veja obras reais, teste cores e peça seu orçamento grátis pelo WhatsApp.">
+  <meta name="theme-color" content="#F4F4F1">
+  <!-- PRÉVIA: versão alternativa do site. Apague a linha abaixo só quando os dados reais estiverem aqui. -->
+  <meta name="robots" content="noindex">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Mestre das Tintas — A gente pinta com capricho">
+  <meta property="og:description" content="Obra limpa, prazo cumprido e preço justo. Orçamento grátis pelo WhatsApp.">
+  <meta property="og:image" content="https://mestre-das-tintas-mu.vercel.app/assets/obras/sala-apartamento-lg.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500..800&family=Manrope:wght@400..800&family=Montserrat:wght@700;800&display=swap">
+  <link rel="preload" as="image" href="/assets/obras/sala-apartamento-sm.jpg">
+  <link rel="stylesheet" href="/v2/v2.css">
+  <!-- Tag do Google (Analytics + Ads): os códigos ficam em /js/rastreamento.js -->
+  <script src="/js/rastreamento.js" defer></script>
+  <script>
+    document.documentElement.classList.add('js');
+    /* Cor escolhida pelo visitante no "Pinte o site" fica guardada */
+    try {
+      var c = localStorage.getItem('mestre-cor-v2');
+      if (c && /^#[0-9a-f]{6}$/i.test(c)) document.documentElement.style.setProperty('--accent', c);
+    } catch (e) {}
+  </script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-m" viewBox="430 100 398 293">
+      <path d="M436 107H529L623 236L724 106H816V228H723V211L621 343L526 210V386H436Z"/>
+      <rect x="722" y="239" width="100" height="34" rx="5"/>
+      <path d="M722 257H712Q707.5 257 707.5 262V280Q707.5 285 712 286.5L766 302Q772 304 772 310V326" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M763 323H781Q783 323 783.3 326L784.5 377Q784.5 387 772 387Q759.5 387 759.5 377L760.7 326Q761 323 763 323Z"/>
+    </symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.050 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.790 19.790 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.3 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></symbol>
+    <symbol id="i-insta" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+    <symbol id="i-rolo" viewBox="0 0 48 48"><rect x="7" y="8" width="28" height="11" rx="2"/><path d="M35 13.5h3.5a2 2 0 0 1 2 2v6a2 2 0 0 1-1.5 2l-13 3.6a2 2 0 0 0-1.5 1.9V32"/><rect x="21.5" y="32" width="6" height="11" rx="2.5"/></symbol>
+    <symbol id="i-lona" viewBox="0 0 48 48"><path d="M6 30h36l-4 10H10z"/><path d="M12 30V18a4 4 0 0 1 4-4h16a4 4 0 0 1 4 4v12"/><path d="M6 30l6-4M42 30l-6-4"/></symbol>
+    <symbol id="i-prazo" viewBox="0 0 48 48"><rect x="7" y="10" width="34" height="31" rx="3"/><path d="M7 19h34M16 6v8M32 6v8"/><path d="M17 30l5 5 9-10"/></symbol>
+    <symbol id="i-preco" viewBox="0 0 48 48"><path d="M12 6h18l8 8v28H12z"/><path d="M30 6v8h8"/><path d="M18 24h14M18 30h14M18 36h8"/></symbol>
+  </defs>
+</svg>
+
+<!-- Abertura rápida na cor do site -->
+<div class="curtain" aria-hidden="true">
+  <svg class="curtain__m" viewBox="0 0 398 293"><use href="#i-m"/></svg>
+</div>
+
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- ============ TOPO ============ -->
+<header class="hdr">
+  <a class="brand" href="#inicio" aria-label="Mestre das Tintas, voltar ao início">
+    <svg class="brand__m" viewBox="0 0 398 293" aria-hidden="true"><use href="#i-m"/></svg>
+    <span class="brand__txt"><b>Mestre</b><small>DAS TINTAS</small></span>
+  </a>
+  <nav class="hdr__nav" aria-label="Principal">
+    <a href="#servicos">Serviços</a>
+    <a href="#obras">Obras</a>
+    <a href="#cores">Cores</a>
+    <a href="#duvidas">Dúvidas</a>
+  </nav>
+  <a class="btn btn--accent btn--sm hdr__cta" data-wa="Olá, Mestre das Tintas! Vim pelo site e quero um orçamento grátis.">
+    <svg aria-hidden="true"><use href="#i-wa"/></svg><span>Orçamento grátis</span>
+  </a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><span></span><span></span></button>
+</header>
+
+<!-- ============ MENU ============ -->
+<dialog class="menu" id="menu" aria-label="Menu">
+  <div class="menu__top">
+    <svg class="brand__m" viewBox="0 0 398 293" aria-hidden="true"><use href="#i-m"/></svg>
+    <button class="menu__close" type="button" aria-label="Fechar menu"><svg aria-hidden="true"><use href="#i-x"/></svg></button>
+  </div>
+  <nav aria-label="Seções">
+    <ul class="menu__list">
+      <li style="--i:0"><a href="#antes-depois">Antes e depois</a></li>
+      <li style="--i:1"><a href="#servicos">Serviços</a></li>
+      <li style="--i:2"><a href="#cores">Pinte o site</a></li>
+      <li style="--i:3"><a href="#obras">Obras</a></li>
+      <li style="--i:4"><a href="#como-funciona">Como funciona</a></li>
+      <li style="--i:5"><a href="#duvidas">Dúvidas</a></li>
+    </ul>
+  </nav>
+  <div class="menu__foot">
+    <a class="btn btn--ink btn--lg btn--block" data-wa="Olá, Mestre das Tintas! Vim pelo site e quero um orçamento grátis.">
+      <svg aria-hidden="true"><use href="#i-wa"/></svg>Chamar no WhatsApp
+    </a>
+    <!-- EDITAR: telefone e Instagram -->
+    <div class="menu__links">
+      <a href="tel:+5500000000000"><svg aria-hidden="true"><use href="#i-phone"/></svg>(00) 00000-0000</a>
+      <a href="https://www.instagram.com/mestredastintas" target="_blank" rel="noopener"><svg aria-hidden="true" class="o"><use href="#i-insta"/></svg>@mestredastintas</a>
+    </div>
+  </div>
+</dialog>
+
+<main id="conteudo">
+
+  <!-- ============ ABERTURA ============ -->
+  <section class="hero" id="inicio">
+    <div class="hero__copy">
+      <h1 class="hero__title">
+        <span class="sr">A gente pinta sua casa, apartamento, fachada, loja ou prédio com capricho.</span>
+        <span class="ln" aria-hidden="true"><span class="ln__in">A gente pinta</span></span>
+        <span class="ln" aria-hidden="true"><span class="ln__in"><span class="swap"><span class="swap__bg"></span><span class="swap__word">sua casa</span></span></span></span>
+        <span class="ln" aria-hidden="true"><span class="ln__in">com capricho.</span></span>
+      </h1>
+      <p class="hero__lead" data-up>Pintura residencial e comercial com obra limpa, prazo cumprido e preço justo. Orçamento grátis pelo WhatsApp.</p>
+      <div class="hero__ctas" data-up>
+        <a class="btn btn--accent btn--lg magnetic" data-wa="Olá, Mestre das Tintas! Vim pelo site e quero um orçamento grátis.">
+          <svg aria-hidden="true"><use href="#i-wa"/></svg>Pedir orçamento grátis
+        </a>
+        <a class="btn btn--ghost btn--lg" href="#obras">Ver obras</a>
+      </div>
+    </div>
+
+    <div class="hero__fan">
+      <figure class="fan fan--1">
+        <img alt="Andaime montado na fachada de tijolinho para pintura em altura" width="640" height="851" src="/assets/obras/fachada-andaime-sm.jpg" decoding="async">
+      </figure>
+      <figure class="fan fan--3">
+        <img alt="Garagem coberta com forro e vigas pintados de branco" width="640" height="844" src="/assets/obras/garagem-sm.jpg" decoding="async">
+      </figure>
+      <figure class="fan fan--2">
+        <img alt="Sala de apartamento com paredes brancas recém-pintadas" width="640" height="855" src="/assets/obras/sala-apartamento-sm.jpg" fetchpriority="high" decoding="async">
+        <figcaption>Obra real, entregue limpa</figcaption>
+      </figure>
+      <svg class="badge" viewBox="0 0 200 200" aria-hidden="true">
+        <defs><path id="badgePath" d="M100 100m-74 0a74 74 0 1 1 148 0a74 74 0 1 1 -148 0"/></defs>
+        <circle cx="100" cy="100" r="98" class="badge__bg"/>
+        <g class="badge__ring"><text class="badge__txt"><textPath href="#badgePath">ORÇAMENTO GRÁTIS • RESPOSTA RÁPIDA • </textPath></text></g>
+        <use href="#i-wa" x="74" y="74" width="52" height="52" class="badge__ico"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ============ FRASE ============ -->
+  <section class="statement">
+    <p class="statement__text" data-words>Do preparo da parede à última demão, a gente cuida de tudo: protege móveis e piso, pinta com capricho e entrega o ambiente limpo, no prazo combinado.</p>
+  </section>
+
+  <!-- ============ FAIXA ============ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Pintura residencial</span><i></i><span>Fachadas</span><i></i><span>Texturas</span><i></i><span>Massa corrida</span><i></i><span>Comercial</span><i></i><span>Madeira e verniz</span><i></i>
+      <span>Pintura residencial</span><i></i><span>Fachadas</span><i></i><span>Texturas</span><i></i><span>Massa corrida</span><i></i><span>Comercial</span><i></i><span>Madeira e verniz</span><i></i>
+    </div>
+  </div>
+
+  <!-- ============ ANTES E DEPOIS ============ -->
+  <section class="sec sec--dark" id="antes-depois">
+    <div class="wrap ba-grid">
+      <header class="head">
+        <h2 class="h2" data-split>Do mofo ao teto liso.</h2>
+        <p data-up>Teto de banheiro com mofo e tinta descascando. A gente raspou, tratou e pintou de novo. Arraste e compare.</p>
+        <ul class="ticks" data-up>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Raspagem da tinta solta</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Tratamento do mofo</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Massa e pintura nova</li>
+        </ul>
+      </header>
+      <div class="ba-box" data-grow>
+        <div class="ba" style="--pos:50%">
+          <img class="ba__img" alt="Depois: teto liso e pintado de branco" width="1140" height="1540" loading="lazy" decoding="async"
+               src="/assets/obras/teto-depois-lg.jpg" srcset="/assets/obras/teto-depois-sm.jpg 640w, /assets/obras/teto-depois-lg.jpg 1080w" sizes="(min-width: 960px) 45vw, 92vw">
+          <div class="ba__before">
+            <img class="ba__img" alt="Antes: teto com mofo e tinta descascando" width="1140" height="1540" loading="lazy" decoding="async"
+                 src="/assets/obras/teto-antes-lg.jpg" srcset="/assets/obras/teto-antes-sm.jpg 640w, /assets/obras/teto-antes-lg.jpg 1080w" sizes="(min-width: 960px) 45vw, 92vw">
+          </div>
+          <span class="ba__lbl ba__lbl--a">Antes</span>
+          <span class="ba__lbl ba__lbl--d">Depois</span>
+          <div class="ba__handle" role="slider" tabindex="0" aria-label="Comparar antes e depois" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="50% antes">
+            <span class="ba__knob"><svg aria-hidden="true"><use href="#i-left"/></svg><svg aria-hidden="true"><use href="#i-right"/></svg></span>
+          </div>
+        </div>
+        <p class="fine fine--dark">Fotos reais do mesmo serviço, antes e depois.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVIÇOS ============ -->
+  <section class="sec" id="servicos">
+    <div class="wrap">
+      <header class="head head--row">
+        <h2 class="h2" data-split>Tudo que a sua parede precisa.</h2>
+        <p data-up>Escolha o serviço e fale direto com a gente. O botão já abre o WhatsApp com a mensagem pronta.</p>
+      </header>
+      <div class="stack">
+        <article class="sc" style="--i:0">
+          <div class="sc__img"><img alt="Quarto pintado de branco, entregue limpo" loading="lazy" decoding="async" width="640" height="853" src="/assets/obras/quarto-sm.jpg"></div>
+          <div class="sc__body">
+            <span class="sc__tag">Casas e apartamentos</span>
+            <h3>Pintura residencial</h3>
+            <p>Salas, quartos, cozinhas e banheiros com acabamento liso e uniforme, em fosco, acetinado ou semibrilho.</p>
+            <a class="btn btn--accent sc__cta" data-wa="Olá! Quero um orçamento de Pintura Residencial."><svg aria-hidden="true"><use href="#i-wa"/></svg>Pedir orçamento</a>
+          </div>
+        </article>
+        <article class="sc" style="--i:1">
+          <div class="sc__img"><img alt="Pintor na escada pintando a fachada de tijolinho" loading="lazy" decoding="async" width="640" height="847" src="/assets/obras/fachada-pintor-escada-sm.jpg"></div>
+          <div class="sc__body">
+            <span class="sc__tag">Muros, fachadas e grades</span>
+            <h3>Fachadas e áreas externas</h3>
+            <p>Tinta resistente a sol, chuva e umidade, com escada ou andaime para pintar em altura com segurança.</p>
+            <a class="btn btn--accent sc__cta" data-wa="Olá! Quero um orçamento de pintura de Fachada / área externa."><svg aria-hidden="true"><use href="#i-wa"/></svg>Pedir orçamento</a>
+          </div>
+        </article>
+        <article class="sc" style="--i:2">
+          <div class="sc__img"><img alt="Parede com textura decorativa em tons de azul" loading="lazy" decoding="async" width="700" height="560" src="https://images.unsplash.com/photo-1610422218546-42b7f1f84dbd?auto=format&amp;fit=crop&amp;w=700&amp;h=560&amp;q=70"><span class="sc__note">Foto ilustrativa</span></div>
+          <div class="sc__body">
+            <span class="sc__tag">Parede de destaque</span>
+            <h3>Texturas e efeitos</h3>
+            <p>Grafiato, cimento queimado, marmorato e efeitos decorativos para dar personalidade ao ambiente.</p>
+            <a class="btn btn--accent sc__cta" data-wa="Olá! Quero um orçamento de Textura / efeito decorativo."><svg aria-hidden="true"><use href="#i-wa"/></svg>Pedir orçamento</a>
+          </div>
+        </article>
+        <article class="sc" style="--i:3">
+          <div class="sc__img"><img alt="Parede com massa nos reparos, pronta para pintar" loading="lazy" decoding="async" width="640" height="865" src="/assets/obras/massa-corrida-sm.jpg"></div>
+          <div class="sc__body">
+            <span class="sc__tag">Trincas, mofo e infiltração</span>
+            <h3>Massa corrida e reparos</h3>
+            <p>Correção de imperfeições antes da tinta. É a base de um acabamento bem feito.</p>
+            <a class="btn btn--accent sc__cta" data-wa="Olá! Quero um orçamento de Massa corrida / reparos."><svg aria-hidden="true"><use href="#i-wa"/></svg>Pedir orçamento</a>
+          </div>
+        </article>
+        <article class="sc" style="--i:4">
+          <div class="sc__img"><img alt="Galpão comercial com paredes em cinza e faixa branca" loading="lazy" decoding="async" width="640" height="474" src="/assets/obras/galpao-comercial-sm.jpg"></div>
+          <div class="sc__body">
+            <span class="sc__tag">Lojas, galpões e condomínios</span>
+            <h3>Comercial e predial</h3>
+            <p>Cronograma combinado para não parar o seu negócio, com a obra organizada do começo ao fim.</p>
+            <a class="btn btn--accent sc__cta" data-wa="Olá! Quero um orçamento de Pintura Comercial / Predial."><svg aria-hidden="true"><use href="#i-wa"/></svg>Pedir orçamento</a>
+          </div>
+        </article>
+        <article class="sc" style="--i:5">
+          <div class="sc__img"><img alt="Peitoril de madeira envernizado, com o piso protegido por plástico" loading="lazy" decoding="async" width="640" height="857" src="/assets/obras/verniz-madeira-sm.jpg"></div>
+          <div class="sc__body">
+            <span class="sc__tag">Portas, rodapés e esquadrias</span>
+            <h3>Madeira e verniz</h3>
+            <p>Verniz ou esmalte com recorte caprichado, sem manchar a parede ao lado.</p>
+            <a class="btn btn--accent sc__cta" data-wa="Olá! Quero um orçamento de verniz / pintura em madeira."><svg aria-hidden="true"><use href="#i-wa"/></svg>Pedir orçamento</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PINTE O SITE ============ -->
+  <section class="sec paint" id="cores">
+    <div class="wrap paint__grid">
+      <header class="head">
+        <h2 class="h2" data-split>Escolha uma cor. A gente pinta até o site.</h2>
+        <p data-up>Toque numa cor e veja a página inteira mudar. Gostou? Manda a cor pra gente.</p>
+      </header>
+
+      <div class="paint__room" data-grow>
+        <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ilustração de uma sala com a parede na cor escolhida">
+          <defs>
+            <linearGradient id="roomLight" x1="0" x2="1" y1="0" y2="0">
+              <stop offset="0" stop-color="#fff" stop-opacity=".2"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".16"/>
+            </linearGradient>
+            <linearGradient id="roomGlass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E4F2FF"/><stop offset="1" stop-color="#A9CDF0"/></linearGradient>
+            <linearGradient id="roomFloor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B78A60"/><stop offset="1" stop-color="#D6AF86"/></linearGradient>
+          </defs>
+          <rect class="room__wall" x="0" y="0" width="400" height="232"/>
+          <rect x="0" y="0" width="400" height="232" fill="url(#roomLight)"/>
+          <rect x="34" y="40" width="92" height="124" rx="3" fill="#F7F7F5"/>
+          <rect x="41" y="47" width="78" height="110" fill="url(#roomGlass)"/>
+          <path d="M80 47v110M41 102h78" stroke="#F7F7F5" stroke-width="5"/>
+          <path d="M52 146L74 58" stroke="#fff" stroke-width="7" opacity=".35"/>
+          <rect x="28" y="162" width="104" height="7" rx="2" fill="#ECE9E3"/>
+          <path d="M28 35h106" stroke="#B9B0A2" stroke-width="3" stroke-linecap="round"/>
+          <path d="M30 36C35 80 27 130 35 178H52C45 130 51 80 47 36Z" fill="#fff" opacity=".88"/>
+          <rect x="206" y="62" width="58" height="72" rx="2" fill="#fff"/>
+          <rect x="211" y="67" width="48" height="62" fill="#F3EEE6"/>
+          <circle cx="228" cy="88" r="11" fill="#E2B14A"/>
+          <path d="M211 129L230 104L244 118L259 98V129Z" fill="#2F5D46"/>
+          <rect x="274" y="80" width="46" height="46" rx="2" fill="#fff"/>
+          <rect x="279" y="85" width="36" height="36" fill="#1E2D48"/>
+          <path d="M284 114C291 95 300 110 310 91" stroke="#9CC6FF" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <path d="M160 122V231" stroke="#2B2B2B" stroke-width="2.5"/>
+          <path d="M151 231h18" stroke="#2B2B2B" stroke-width="3" stroke-linecap="round"/>
+          <path d="M146 100H174L182 124H138Z" fill="#F4EEE3"/>
+          <ellipse cx="276" cy="235" rx="112" ry="6" fill="#000" opacity=".16"/>
+          <rect x="190" y="148" width="172" height="58" rx="14" fill="#E9E2D6"/>
+          <rect x="178" y="170" width="26" height="60" rx="11" fill="#E0D8CA"/>
+          <rect x="348" y="170" width="26" height="60" rx="11" fill="#E0D8CA"/>
+          <rect x="196" y="190" width="160" height="32" rx="9" fill="#DAD1C2"/>
+          <path d="M276 192V220" stroke="#CABFAD" stroke-width="2"/>
+          <rect x="206" y="158" width="44" height="36" rx="9" fill="#1E2D48" transform="rotate(-6 228 176)"/>
+          <rect x="302" y="158" width="44" height="36" rx="9" fill="#E2B14A" transform="rotate(5 324 176)"/>
+          <rect x="256" y="164" width="36" height="30" rx="8" fill="#F7F3EC"/>
+          <path d="M196 229v6M356 229v6" stroke="#5A4632" stroke-width="4" stroke-linecap="round"/>
+          <rect x="0" y="228" width="400" height="6" fill="#F7F4EE"/>
+          <rect x="0" y="234" width="400" height="66" fill="url(#roomFloor)"/>
+          <path d="M0 252H400M0 272H400M0 291H400" stroke="#A47A52" stroke-width="1" opacity=".5"/>
+          <path d="M60 234v18M180 234v18M300 234v18M120 252v20M240 252v20M360 252v20M30 272v19M150 272v19M270 272v19M390 272v19" stroke="#A47A52" stroke-width="1" opacity=".45"/>
+          <path d="M156 246H390L400 284H128Z" fill="#EFE8DC"/>
+          <path d="M162 254H388M150 264H394M140 274H398" stroke="#DCD1C0" stroke-width="2"/>
+          <path d="M10 204H38L35 234H13Z" fill="#C46A4A"/>
+          <path d="M24 205C10 190 4 170 8 150C18 165 24 185 24 205Z" fill="#3E7B4F"/>
+          <path d="M24 205C30 185 40 170 52 162C52 180 40 196 24 205Z" fill="#5A9B63"/>
+          <path d="M24 205C20 185 22 160 30 140C36 160 32 186 24 205Z" fill="#4C8A58"/>
+        </svg>
+      </div>
+
+      <div class="paint__pick">
+        <div class="swatches" role="radiogroup" aria-label="Cores para pintar o site">
+          <button class="sw" type="button" role="radio" aria-checked="true" style="--c:#007CFF" data-name="Azul Mestre" aria-label="Azul Mestre"></button>
+          <button class="sw" type="button" role="radio" aria-checked="false" style="--c:#FF5A1F" data-name="Laranja Mestre" aria-label="Laranja Mestre" tabindex="-1"></button>
+          <button class="sw" type="button" role="radio" aria-checked="false" style="--c:#C4532F" data-name="Terracota" aria-label="Terracota" tabindex="-1"></button>
+          <button class="sw" type="button" role="radio" aria-checked="false" style="--c:#9CAF88" data-name="Verde Sálvia" aria-label="Verde Sálvia" tabindex="-1"></button>
+          <button class="sw" type="button" role="radio" aria-checked="false" style="--c:#E8A93A" data-name="Amarelo Ocre" aria-label="Amarelo Ocre" tabindex="-1"></button>
+          <button class="sw" type="button" role="radio" aria-checked="false" style="--c:#2F5D46" data-name="Verde Floresta" aria-label="Verde Floresta" tabindex="-1"></button>
+          <button class="sw" type="button" role="radio" aria-checked="false" style="--c:#D99A8E" data-name="Rosa Argila" aria-label="Rosa Argila" tabindex="-1"></button>
+          <button class="sw" type="button" role="radio" aria-checked="false" style="--c:#A89BD0" data-name="Lavanda" aria-label="Lavanda" tabindex="-1"></button>
+          <button class="sw" type="button" role="radio" aria-checked="false" style="--c:#1E2D48" data-name="Azul Noite" aria-label="Azul Noite" tabindex="-1"></button>
+          <button class="sw" type="button" role="radio" aria-checked="false" style="--c:#3F4448" data-name="Grafite" aria-label="Grafite" tabindex="-1"></button>
+        </div>
+        <p class="paint__now" aria-live="polite">Cor escolhida: <b class="paint__name">Azul Mestre</b></p>
+        <a class="btn btn--ink btn--lg paint__cta" data-wa="Olá! Escolhi uma cor no site e quero um orçamento.">
+          <svg aria-hidden="true"><use href="#i-wa"/></svg><span>Quero pintar de <span class="paint__cta-name">Azul Mestre</span></span>
+        </a>
+        <p class="fine">Cores ilustrativas. Na visita, a gente leva a cartela física para você ver a cor real no seu ambiente.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ OBRAS ============ -->
+  <section class="sec sec--dark works" id="obras">
+    <div class="works__pin">
+      <header class="wrap head head--row">
+        <h2 class="h2" data-split>Obras reais, feitas pela equipe.</h2>
+        <p data-up>Arraste para o lado e toque numa foto para ver grande.</p>
+      </header>
+      <!-- Fotos reais de serviços do Mestre das Tintas (pasta assets/obras) -->
+      <div class="works__track">
+        <button class="wk" type="button" data-lb="/assets/obras/casa-nova-escada-lg.jpg" data-cap="Casa em obra, pé-direito duplo e escada">
+          <img alt="Casa nova com pé-direito duplo, escada de mármore e paredes claras" loading="lazy" decoding="async" width="640" height="409" src="/assets/obras/casa-nova-escada-sm.jpg">
+          <span class="wk__cap"><b>Casa em obra</b><small>Pé-direito duplo e escada</small></span>
+        </button>
+        <button class="wk" type="button" data-lb="/assets/obras/corredor-lg.jpg" data-cap="Corredor, paredes, teto e portas em branco">
+          <img alt="Corredor com paredes brancas e piso de madeira" loading="lazy" decoding="async" width="640" height="857" src="/assets/obras/corredor-sm.jpg">
+          <span class="wk__cap"><b>Corredor</b><small>Paredes, teto e portas</small></span>
+        </button>
+        <button class="wk" type="button" data-lb="/assets/obras/sacada-lg.jpg" data-cap="Sacada, teto e paredes em branco">
+          <img alt="Sacada com teto e paredes pintados de branco" loading="lazy" decoding="async" width="640" height="848" src="/assets/obras/sacada-sm.jpg">
+          <span class="wk__cap"><b>Sacada</b><small>Teto e paredes</small></span>
+        </button>
+        <button class="wk" type="button" data-lb="/assets/obras/galpao-comercial-lg.jpg" data-cap="Galpão comercial, cinza com faixa branca">
+          <img alt="Galpão comercial com paredes em cinza e faixa branca" loading="lazy" decoding="async" width="640" height="474" src="/assets/obras/galpao-comercial-sm.jpg">
+          <span class="wk__cap"><b>Galpão comercial</b><small>Cinza com faixa branca</small></span>
+        </button>
+        <button class="wk" type="button" data-lb="/assets/obras/teto-banheiro-lg.jpg" data-cap="Teto do banheiro renovado em branco">
+          <img alt="Teto de banheiro pintado de branco" loading="lazy" decoding="async" width="640" height="859" src="/assets/obras/teto-banheiro-sm.jpg">
+          <span class="wk__cap"><b>Teto do banheiro</b><small>Renovado em branco</small></span>
+        </button>
+        <button class="wk" type="button" data-lb="/assets/obras/fachada-pintor-escada-lg.jpg" data-cap="Fachada em tijolinho, grafite com beiral branco">
+          <img alt="Pintor na escada pintando a fachada de tijolinho em grafite" loading="lazy" decoding="async" width="640" height="847" src="/assets/obras/fachada-pintor-escada-sm.jpg">
+          <span class="wk__cap"><b>Fachada em tijolinho</b><small>Grafite com beiral branco</small></span>
+        </button>
+        <button class="wk" type="button" data-lb="/assets/obras/garagem-lg.jpg" data-cap="Garagem coberta, forro e vigas em branco">
+          <img alt="Garagem coberta com forro e vigas pintados de branco e parede de tijolinho grafite" loading="lazy" decoding="async" width="640" height="844" src="/assets/obras/garagem-sm.jpg">
+          <span class="wk__cap"><b>Garagem coberta</b><small>Forro e vigas em branco</small></span>
+        </button>
+        <button class="wk" type="button" data-lb="/assets/obras/quarto-lg.jpg" data-cap="Quarto entregue limpo, pronto para a mudança">
+          <img alt="Quarto vazio com paredes brancas e piso laminado" loading="lazy" decoding="async" width="640" height="853" src="/assets/obras/quarto-sm.jpg">
+          <span class="wk__cap"><b>Quarto</b><small>Pronto para a mudança</small></span>
+        </button>
+        <button class="wk" type="button" data-lb="/assets/obras/sala-apartamento-lg.jpg" data-cap="Sala de apartamento, paredes e teto em branco">
+          <img alt="Sala de apartamento com paredes brancas recém-pintadas" loading="lazy" decoding="async" width="640" height="855" src="/assets/obras/sala-apartamento-sm.jpg">
+          <span class="wk__cap"><b>Sala de apartamento</b><small>Paredes e teto</small></span>
+        </button>
+        <button class="wk" type="button" data-lb="/assets/obras/fachada-andaime-lg.jpg" data-cap="Pintura em altura, andaime na fachada">
+          <img alt="Andaime montado na fachada de tijolinho para pintura em altura" loading="lazy" decoding="async" width="640" height="851" src="/assets/obras/fachada-andaime-sm.jpg">
+          <span class="wk__cap"><b>Pintura em altura</b><small>Andaime na fachada</small></span>
+        </button>
+        <button class="wk" type="button" data-lb="/assets/obras/verniz-madeira-lg.jpg" data-cap="Peitoril envernizado, com o piso protegido">
+          <img alt="Peitoril de madeira envernizado, com o piso protegido por plástico" loading="lazy" decoding="async" width="640" height="857" src="/assets/obras/verniz-madeira-sm.jpg">
+          <span class="wk__cap"><b>Peitoril envernizado</b><small>Piso protegido</small></span>
+        </button>
+      </div>
+      <div class="wrap works__bar" aria-hidden="true"><span class="works__fill"></span></div>
+    </div>
+  </section>
+
+  <!-- ============ POR QUE O MESTRE ============ -->
+  <section class="sec" id="motivos">
+    <div class="wrap">
+      <header class="head">
+        <h2 class="h2" data-split>Por que chamar o Mestre.</h2>
+      </header>
+      <ul class="why">
+        <li class="why__item" data-up>
+          <span class="why__ico"><svg aria-hidden="true"><use href="#i-rolo"/></svg></span>
+          <h3>Acabamento caprichado</h3>
+          <p>Parede lisa, sem marca de rolo, recorte reto no teto e no rodapé.</p>
+        </li>
+        <li class="why__item" data-up>
+          <span class="why__ico"><svg aria-hidden="true"><use href="#i-lona"/></svg></span>
+          <h3>Obra limpa</h3>
+          <p>Móveis e piso cobertos com lona e fita. No fim, tudo volta limpo pro lugar.</p>
+        </li>
+        <li class="why__item" data-up>
+          <span class="why__ico"><svg aria-hidden="true"><use href="#i-prazo"/></svg></span>
+          <h3>Prazo cumprido</h3>
+          <p>O prazo vem escrito no orçamento. E é esse prazo que a gente cumpre.</p>
+        </li>
+        <li class="why__item" data-up>
+          <span class="why__ico"><svg aria-hidden="true"><use href="#i-preco"/></svg></span>
+          <h3>Preço justo</h3>
+          <p>Orçamento grátis, detalhado e sem letra miúda. Você sabe o que está pagando.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ COMO FUNCIONA ============ -->
+  <section class="sec sec--soft" id="como-funciona">
+    <div class="wrap steps-grid">
+      <header class="head">
+        <h2 class="h2" data-split>Do primeiro “oi” à parede pronta.</h2>
+        <a class="btn btn--accent btn--lg steps__cta" data-up data-wa="Olá! Quero começar pelo passo 1: orçamento grátis de pintura.">
+          <svg aria-hidden="true"><use href="#i-wa"/></svg>Começar pelo passo 1
+        </a>
+      </header>
+      <ol class="steps">
+        <li class="steps__line" aria-hidden="true"><span class="steps__fill"></span></li>
+        <li class="step"><span class="step__n">1</span><div><h3>Você chama no WhatsApp</h3><p>Manda fotos ou conta o que precisa. A gente responde rapidinho.</p></div></li>
+        <li class="step"><span class="step__n">2</span><div><h3>Visita e orçamento grátis</h3><p>Medimos tudo, tiramos suas dúvidas e mandamos a proposta detalhada.</p></div></li>
+        <li class="step"><span class="step__n">3</span><div><h3>Mãos à obra</h3><p>Proteção completa, preparo da superfície e pintura no prazo combinado.</p></div></li>
+        <li class="step"><span class="step__n">4</span><div><h3>Entrega limpa</h3><p>Vistoria junto com você, limpeza final e o ambiente pronto para usar.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ DEPOIMENTOS ============ -->
+  <section class="sec reviews-sec" id="depoimentos">
+    <div class="wrap">
+      <header class="head">
+        <h2 class="h2" data-split>Quem chamou, recomenda.</h2>
+      </header>
+    </div>
+    <!-- EXEMPLOS: substituir por avaliações REAIS de clientes (Google / WhatsApp) -->
+    <div class="reviews">
+      <div class="reviews__track">
+        <figure class="rv"><div class="stars" role="img" aria-label="5 de 5 estrelas"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg></div><blockquote>“Pintaram meu apartamento inteiro em 4 dias, sem deixar um respingo no chão. Parece outro lugar!”</blockquote><figcaption><span class="av">J</span><span><b>Juliana M.</b><small>Apartamento 2 quartos</small></span></figcaption></figure>
+        <figure class="rv"><div class="stars" role="img" aria-label="5 de 5 estrelas"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg></div><blockquote>“Orçamento rápido, preço justo e cumpriram exatamente o prazo combinado. Já indiquei pra família toda.”</blockquote><figcaption><span class="av">R</span><span><b>Ricardo S.</b><small>Fachada residencial</small></span></figcaption></figure>
+        <figure class="rv"><div class="stars" role="img" aria-label="5 de 5 estrelas"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg></div><blockquote>“A ajuda na escolha das cores fez toda a diferença. O resultado ficou perfeito.”</blockquote><figcaption><span class="av">P</span><span><b>Patrícia L.</b><small>Sala e cozinha</small></span></figcaption></figure>
+        <figure class="rv"><div class="stars" role="img" aria-label="5 de 5 estrelas"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg></div><blockquote>“Equipe educada, organizada e caprichosa. Limparam tudo no final. Nota 10!”</blockquote><figcaption><span class="av">M</span><span><b>Marcos A.</b><small>Escritório comercial</small></span></figcaption></figure>
+      </div>
+    </div>
+    <!-- PRÉVIA: apague esta linha quando os depoimentos reais estiverem no lugar -->
+    <p class="wrap fine">*Depoimentos de exemplo.</p>
+  </section>
+
+  <!-- ============ DÚVIDAS ============ -->
+  <section class="sec" id="duvidas">
+    <div class="wrap faq-grid">
+      <header class="head">
+        <h2 class="h2" data-split>Perguntas frequentes.</h2>
+        <p data-up>Não achou sua dúvida? Chama no WhatsApp que a gente responde.</p>
+      </header>
+      <div class="faq">
+        <div class="faq__item" data-up>
+          <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="f1">O orçamento é mesmo grátis?<span class="faq__ico" aria-hidden="true"></span></button></h3>
+          <div class="faq__a" id="f1" role="region"><div><p>Sim. A visita e o orçamento são gratuitos e sem compromisso. Você só fecha se gostar da proposta.</p></div></div>
+        </div>
+        <div class="faq__item" data-up>
+          <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="f2">Vocês fornecem o material?<span class="faq__ico" aria-hidden="true"></span></button></h3>
+          <div class="faq__a" id="f2" role="region"><div><p>Você escolhe: a gente pode fornecer todo o material ou usar o que você já comprou. Se precisar, orientamos a compra certinha.</p></div></div>
+        </div>
+        <div class="faq__item" data-up>
+          <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="f3">Preciso tirar os móveis de casa?<span class="faq__ico" aria-hidden="true"></span></button></h3>
+          <div class="faq__a" id="f3" role="region"><div><p>Não. A gente afasta e cobre tudo com lona e plástico. Você só precisa guardar objetos pequenos e frágeis.</p></div></div>
+        </div>
+        <div class="faq__item" data-up>
+          <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="f4">Quanto tempo demora a obra?<span class="faq__ico" aria-hidden="true"></span></button></h3>
+          <div class="faq__a" id="f4" role="region"><div><p>Depende do tamanho e do estado das paredes. Um apartamento de 2 quartos costuma levar poucos dias. O prazo exato vem no orçamento, e a gente cumpre.</p></div></div>
+        </div>
+        <div class="faq__item" data-up>
+          <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="f5">O serviço tem garantia?<span class="faq__ico" aria-hidden="true"></span></button></h3>
+          <div class="faq__a" id="f5" role="region"><div><p>Tem, por escrito. Se algo não ficar como combinado, a gente volta e resolve.</p></div></div>
+        </div>
+        <div class="faq__item" data-up>
+          <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="f6">Quais as formas de pagamento?<span class="faq__ico" aria-hidden="true"></span></button></h3>
+          <!-- EDITAR: condições reais de pagamento -->
+          <div class="faq__a" id="f6" role="region"><div><p>PIX, transferência e cartão de crédito. Para obras maiores, a gente combina condições facilitadas.</p></div></div>
+        </div>
+        <div class="faq__item" data-up>
+          <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="f7">Vocês atendem a minha região?<span class="faq__ico" aria-hidden="true"></span></button></h3>
+          <!-- EDITAR: cidade/região atendida -->
+          <div class="faq__a" id="f7" role="region"><div><p>Atendemos a cidade e a região. Manda sua localização no WhatsApp que a gente confirma na hora.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTATO ============ -->
+  <section class="final" id="contato">
+    <div class="wrap">
+      <h2 class="final__title" data-chars>Bora pintar?</h2>
+      <div class="final__row">
+        <p class="final__lead" data-up>Conta o que você precisa e receba o orçamento grátis pelo WhatsApp.</p>
+        <div class="final__btns" data-up>
+          <a class="btn btn--ink btn--lg magnetic" data-wa="Olá, Mestre das Tintas! Quero meu orçamento grátis."><svg aria-hidden="true"><use href="#i-wa"/></svg>Pedir orçamento grátis</a>
+          <a class="btn btn--line btn--lg" href="tel:+5500000000000"><svg aria-hidden="true" class="o"><use href="#i-phone"/></svg>Ligar agora</a>
+        </div>
+      </div>
+      <!-- EDITAR: horário e região -->
+      <ul class="final__info" data-up>
+        <li><svg aria-hidden="true" class="o"><use href="#i-clock"/></svg>Seg a Sáb, das 7h às 18h</li>
+        <li><svg aria-hidden="true" class="o"><use href="#i-pin"/></svg>Sua cidade e região</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<!-- ============ RODAPÉ ============ -->
+<footer class="foot">
+  <div class="wrap foot__in">
+    <a class="brand brand--foot" href="#inicio" aria-label="Mestre das Tintas, voltar ao início">
+      <svg class="brand__m" viewBox="0 0 398 293" aria-hidden="true"><use href="#i-m"/></svg>
+      <span class="brand__txt"><b>Mestre</b><small>DAS TINTAS</small></span>
+    </a>
+    <p class="foot__tag">Pintura residencial e comercial com acabamento de mestre.</p>
+    <!-- EDITAR: contatos reais -->
+    <ul class="foot__list">
+      <li><a data-wa="Olá, Mestre das Tintas!"><svg aria-hidden="true"><use href="#i-wa"/></svg>(00) 00000-0000</a></li>
+      <li><a href="https://www.instagram.com/mestredastintas" target="_blank" rel="noopener"><svg aria-hidden="true" class="o"><use href="#i-insta"/></svg>@mestredastintas</a></li>
+      <li><a href="mailto:contato@mestredastintas.com.br"><svg aria-hidden="true" class="o"><use href="#i-mail"/></svg>contato@mestredastintas.com.br</a></li>
+    </ul>
+    <p class="foot__legal">© <span data-year>2026</span> Mestre das Tintas. CNPJ 00.000.000/0001-00</p>
+  </div>
+</footer>
+
+<!-- ============ BARRA FIXA (celular) ============ -->
+<div class="dock" aria-label="Ações rápidas">
+  <a class="dock__wa" data-wa="Olá, Mestre das Tintas! Vim pelo site e quero um orçamento grátis."><svg aria-hidden="true"><use href="#i-wa"/></svg>Orçamento grátis</a>
+  <a class="dock__call" href="tel:+5500000000000" aria-label="Ligar agora"><svg aria-hidden="true" class="o"><use href="#i-phone"/></svg></a>
+</div>
+
+<!-- ============ FOTO GRANDE ============ -->
+<dialog class="lb" aria-label="Foto da obra">
+  <button class="lb__close" type="button" aria-label="Fechar foto"><svg aria-hidden="true" class="o"><use href="#i-x"/></svg></button>
+  <figure class="lb__fig">
+    <img class="lb__img" alt="Casa nova com pé-direito duplo, escada de mármore e paredes claras" src="/assets/obras/casa-nova-escada-lg.jpg" loading="lazy" decoding="async">
+    <figcaption><span class="lb__cap"></span><span class="lb__n"></span></figcaption>
+  </figure>
+  <div class="lb__nav">
+    <button class="lb__btn" type="button" data-lb-go="-1" aria-label="Foto anterior"><svg aria-hidden="true" class="o"><use href="#i-left"/></svg></button>
+    <button class="lb__btn" type="button" data-lb-go="1" aria-label="Próxima foto"><svg aria-hidden="true" class="o"><use href="#i-right"/></svg></button>
+  </div>
+</dialog>
+
+<div class="cursor" aria-hidden="true"><span class="cursor__label">Ver</span></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+<script src="/v2/v2.js" defer></script>
+</body>
+</html>

@@ -58,3 +58,9 @@ Outras opções, se um dia precisar trocar de hospedagem:
 - Galeria de obras em pilha de cards para arrastar com o dedo.
 - Escorridos de tinta entre as seções, contadores, FAQ animado, barra fixa de WhatsApp.
 - Vibração leve ao tocar (Android), respeita "reduzir movimento" do sistema e funciona sem as animações se o GSAP não carregar.
+
+## Google Analytics e anúncios
+
+- Os códigos do Google (Analytics e Google Ads) ficam em `js/rastreamento.js`, que vale para as duas versões do site. Vazio, nada do Google é carregado.
+- Cada clique em botão de WhatsApp ou de ligação vira o evento `generate_lead` no Google Analytics.
+- O passo a passo das contas e da campanha está em `ANUNCIOS-GOOGLE.md`.
