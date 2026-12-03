@@ -4,8 +4,8 @@
   "description": "Pintura residencial e comercial — orçamento grátis.",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#011C30",
-  "theme_color": "#011C30",
+  "background_color": "#F4F4F1",
+  "theme_color": "#F4F4F1",
   "lang": "pt-BR",
   "icons": [
     { "src": "assets/brand/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }

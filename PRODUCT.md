@@ -31,10 +31,10 @@ O cliente escolhe o Mestre por quatro motivos confirmados pelo dono: capricho no
 
 ## Capabilities and Constraints
 
-- Página única estática (HTML, CSS e JavaScript, com GSAP 3.12.5 via cdnjs), feita primeiro para celular.
+- Página única estática (HTML, CSS e JavaScript, com GSAP 3.12.5 e ScrollTrigger via cdnjs e Lenis via jsDelivr), feita primeiro para celular. Fontes: Unbounded (títulos), Manrope (textos) e Montserrat só no nome da logo.
 - Publicada na Vercel (time Rangel LTDA). Cada push na branch `main` do GitHub `Rangel202/mestre-das-tintas` publica sozinho.
 - Todos os botões de WhatsApp saem de `CONFIG.whatsapp` em `js/main.js`, com mensagem pronta por contexto (serviço escolhido, cor do simulador).
-- Seções atuais: abertura com o M da logo, hero com rolo pintando a foto, antes e depois arrastável, serviços em carrossel, simulador de cores, por que o Mestre, como funciona, galeria de obras em pilha, depoimentos, perguntas frequentes e contato, mais a barra fixa de WhatsApp e ligação.
+- Seções atuais: abertura com o M da logo, título com palavra que troca e leque de fotos, frase pintada na rolagem, faixa de serviços, antes e depois arrastável, serviços em cartões que empilham, "Pinte o site" (o visitante troca a cor da página inteira), galeria de obras, por que o Mestre, como funciona, depoimentos, perguntas frequentes e contato final, mais a barra fixa de WhatsApp e ligação. A versão anterior do site fica em `/v1/` e `/v2/` redireciona para a página inicial.
 - Serviços no site: pintura residencial, fachadas e áreas externas, texturas, massa corrida e reparos, pintura comercial e predial, madeira e verniz.
 - A calculadora de tinta foi removida a pedido do cliente em outubro de 2026. Não reintroduzir.
 - O site tem `noindex` enquanto houver dados de exemplo.
@@ -46,7 +46,7 @@ O cliente escolhe o Mestre por quatro motivos confirmados pelo dono: capricho no
 - Logo: "M" com rolo de pintura. Vetor em `assets/brand/mestre-icone.svg`, original em `assets/brand/logo-original.webp`.
 - Cores da logo: azul `#007CFF`, navy `#011C30` e branco.
 - Idioma: português do Brasil, tom direto e próximo ("a gente").
-- O visual atual do site foi aprovado. Em outubro de 2026 um redesenho foi testado e recusado pelo usuário ("tava melhor antes"). Refinamentos preservam o visual atual.
+- Em dezembro de 2026 a versão nova (tema claro, azul da logo `#007CFF` como cor principal, animações fortes) foi aprovada e virou o site principal. Antes disso, um redesenho austero (outubro de 2026) e um conceito de azulejos (novembro de 2026) foram recusados. Refinamentos preservam o visual atual.
 
 ## Evidence on Hand
 

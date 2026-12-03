@@ -10,11 +10,11 @@ Este arquivo não vai para o site publicado.
 
 Anúncio pago manda gente para o site. Se o site ainda tiver dados de exemplo, o dinheiro vai embora. Antes de ligar a campanha:
 
-- [ ] Colocar o **número real do WhatsApp** em `js/main.js` (versão 1) e `v2/v2.js` (versão 2), no `CONFIG.whatsapp`.
+- [ ] Colocar o **número real do WhatsApp** em `js/main.js`, no `CONFIG.whatsapp`.
 - [ ] Colocar o **telefone real** nos links `tel:` e no rodapé.
 - [ ] Definir a **cidade e a região atendida** (aparece no site e é usada para mirar o anúncio).
 - [ ] Trocar os **depoimentos de exemplo** por avaliações reais, ou tirar a seção. O Google pode reprovar anúncio que leva para página com depoimento inventado.
-- [ ] Escolher qual versão vai ser o site principal (versão 1 ou versão 2).
+- [x] Site principal escolhido: a versão nova (a anterior fica em `/v1/`).
 - [ ] Testar no celular: tocar em "Pedir orçamento" tem que abrir o WhatsApp certo.
 
 ## 2. Contas (no nome do dono do Mestre das Tintas)
@@ -46,7 +46,7 @@ window.RASTREIO = {
 };
 ```
 
-Depois é só publicar (push no GitHub). O arquivo vale para as duas versões do site.
+Depois é só publicar (push no GitHub). O arquivo vale para a página principal e para a versão anterior em `/v1/`.
 
 O que o site já mede sozinho:
 
