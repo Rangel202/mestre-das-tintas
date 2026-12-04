@@ -1,12 +1,13 @@
 /* =========================================================
    Mestre das Tintas: tag do Google (Google Analytics 4 + Google Ads)
-   Usado pelas duas versões do site (/ e /v2/).
+   Usado pelas duas versões do site (/ e /v1/).
 
    EDITAR: cole os códigos abaixo quando as contas estiverem criadas.
    Enquanto estiverem vazios, nada do Google é carregado.
    ========================================================= */
 window.RASTREIO = {
-  analytics: '',              // Google Analytics 4, ex.: 'G-AB12CD34EF'
+  tag: 'GTM-56HPZ9TQ',        // tag do Google (criada pelo Google Analytics; já envia para o G-68XWQDNK5M)
+  analytics: '',              // só use se não houver "tag": Google Analytics 4, ex.: 'G-AB12CD34EF'
   ads: '',                    // Google Ads, ex.: 'AW-123456789'
   conversaoWhatsApp: '',      // rótulo da conversão "Clique no WhatsApp" no Google Ads, ex.: 'AbC-D_efG-h12_34-567'
   conversaoLigacao: ''        // rótulo da conversão "Clique para ligar" no Google Ads
@@ -21,7 +22,15 @@ window.RASTREIO = {
   function gtag() { window.dataLayer.push(arguments); }
   window.gtag = window.gtag || gtag;
 
-  if (ids.length) {
+  if (R.tag) {
+    /* Igual ao código que o Google mostra em "Configurar uma tag do Google" */
+    var t = document.createElement('script');
+    t.async = true;
+    t.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(R.tag);
+    document.head.appendChild(t);
+    gtag('js', new Date());
+    if (R.ads) gtag('config', R.ads);
+  } else if (ids.length) {
     var s = document.createElement('script');
     s.async = true;
     s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(ids[0]);
