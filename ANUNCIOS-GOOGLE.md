@@ -10,8 +10,8 @@ Este arquivo não vai para o site publicado.
 
 Anúncio pago manda gente para o site. Se o site ainda tiver dados de exemplo, o dinheiro vai embora. Antes de ligar a campanha:
 
-- [ ] Colocar o **número real do WhatsApp** em `js/main.js`, no `CONFIG.whatsapp`.
-- [ ] Colocar o **telefone real** nos links `tel:` e no rodapé.
+- [x] **WhatsApp real** no site: (51) 98564-1249, em `js/main.js` (`CONFIG.whatsapp`).
+- [x] **Telefone real** nos links de ligação e no rodapé: o mesmo número. E-mail: mestredastintass@gmail.com.
 - [ ] Definir a **cidade e a região atendida** (aparece no site e é usada para mirar o anúncio).
 - [ ] Trocar os **depoimentos de exemplo** por avaliações reais, ou tirar a seção. O Google pode reprovar anúncio que leva para página com depoimento inventado.
 - [x] Site principal escolhido: a versão nova (a anterior fica em `/v1/`).
@@ -149,8 +149,8 @@ curso, cursos, vaga, vagas, emprego, trabalhe conosco, salário, como pintar, tu
 
 - **Sitelinks:** Antes e depois (`#antes-depois`), Serviços (`#servicos`), Obras (`#obras`), Dúvidas (`#duvidas`).
 - **Frases de destaque:** Orçamento Grátis · Obra Limpa · Prazo Cumprido · Preço Justo.
-- **Chamada:** o telefone real.
-- **Mensagem (WhatsApp):** o número real, se a conta oferecer essa opção.
+- **Chamada:** (51) 98564-1249.
+- **Mensagem (WhatsApp):** (51) 98564-1249, se a conta oferecer essa opção.
 - **Local:** vincular o Perfil da Empresa no Google.
 
 ## 5. O que acompanhar

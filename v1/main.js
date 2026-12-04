@@ -9,7 +9,7 @@
      ====================================================== */
   const CONFIG = {
     // WhatsApp com DDI + DDD + número, só dígitos. Ex.: 5511987654321
-    whatsapp: '5500000000000',
+    whatsapp: '5551985641249',
     // Mensagem usada quando um link não define a própria
     mensagemPadrao: 'Olá, Mestre das Tintas! Vim pelo site e quero um orçamento grátis.',
   };

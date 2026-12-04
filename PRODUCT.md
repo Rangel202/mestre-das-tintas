@@ -38,7 +38,7 @@ O cliente escolhe o Mestre por quatro motivos confirmados pelo dono: capricho no
 - Serviços no site: pintura residencial, fachadas e áreas externas, texturas, massa corrida e reparos, pintura comercial e predial, madeira e verniz.
 - A calculadora de tinta foi removida a pedido do cliente em outubro de 2026. Não reintroduzir.
 - O site tem `noindex` enquanto houver dados de exemplo.
-- Ainda indefinido: cidade e região atendidas, horário de atendimento, telefone, Instagram, e-mail, CNPJ, formas de pagamento, prazo da garantia, anos de experiência e número de obras.
+- Ainda indefinido: cidade e região atendidas, horário de atendimento, Instagram, CNPJ, formas de pagamento, prazo da garantia, anos de experiência e número de obras.
 
 ## Brand Commitments
 
@@ -52,11 +52,11 @@ O cliente escolhe o Mestre por quatro motivos confirmados pelo dono: capricho no
 
 - Fotos reais de serviços em `assets/obras/`, cada uma em `-lg.jpg` (1080 px) e `-sm.jpg` (640 px): fachada de tijolinho com pintor na escada, fachada com andaime, garagem coberta, peitoril envernizado, galpão comercial, sala de apartamento, corredor, quarto, sacada, teto de banheiro, casa em obra com escada e parede com massa.
 - Par antes e depois de um teto com mofo (`teto-antes`, `teto-depois`), confirmado como o mesmo serviço.
-- Existem, mas ainda não foram enviados para o site: o número real de WhatsApp e avaliações reais de clientes.
+- Contato real no site desde dezembro de 2026: WhatsApp e telefone (51) 98564-1249 (o mesmo número) e e-mail mestredastintass@gmail.com (com dois "s"). Avaliações reais de clientes existem, mas ainda não foram enviadas.
 - Não inventar nem apresentar como real:
   - Os depoimentos atuais do site são exemplos e estão marcados como "Depoimentos de exemplo".
   - Os números "+500 obras" e "10+ anos" são exemplos.
-  - Telefone `(00) 00000-0000`, WhatsApp `5500000000000`, CNPJ e região são provisórios.
+  - CNPJ, Instagram, horário e região são provisórios.
   - O card "Texturas" usa foto de banco de imagem (Unsplash), não é obra própria.
 
 ## Product Principles

@@ -6,7 +6,7 @@
 
   /* ---------- EDITAR: número do WhatsApp (DDI + DDD + número, só dígitos) ---------- */
   const CONFIG = {
-    whatsapp: '5500000000000',
+    whatsapp: '5551985641249',
     mensagemPadrao: 'Olá, Mestre das Tintas! Vim pelo site e quero um orçamento grátis.'
   };
 
