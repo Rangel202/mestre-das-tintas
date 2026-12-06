@@ -6,9 +6,12 @@
    Enquanto estiverem vazios, nada do Google é carregado.
    ========================================================= */
 window.RASTREIO = {
-  tag: 'GTM-56HPZ9TQ',        // tag do Google (criada pelo Google Analytics; já envia para o G-68XWQDNK5M)
-  analytics: '',              // só use se não houver "tag": Google Analytics 4, ex.: 'G-AB12CD34EF'
-  ads: '',                    // Google Ads, ex.: 'AW-123456789'
+  tags: [
+    'GTM-56HPZ9TQ',           // tag do Google Analytics (envia para o G-68XWQDNK5M)
+    'GTM-TBJWGTKB'            // tag do Google Ads (envia para o AW-18614457406)
+  ],
+  analytics: '',              // só use se não houver "tags": Google Analytics 4, ex.: 'G-AB12CD34EF'
+  ads: 'AW-18614457406',      // conta do Google Ads (usada nas conversões abaixo)
   conversaoWhatsApp: '',      // rótulo da conversão "Clique no WhatsApp" no Google Ads, ex.: 'AbC-D_efG-h12_34-567'
   conversaoLigacao: ''        // rótulo da conversão "Clique para ligar" no Google Ads
 };
@@ -22,14 +25,15 @@ window.RASTREIO = {
   function gtag() { window.dataLayer.push(arguments); }
   window.gtag = window.gtag || gtag;
 
-  if (R.tag) {
-    /* Igual ao código que o Google mostra em "Configurar uma tag do Google" */
-    var t = document.createElement('script');
-    t.async = true;
-    t.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(R.tag);
-    document.head.appendChild(t);
+  if (R.tags && R.tags.length) {
+    /* Igual ao código que o Google mostra em "Configurar uma tag do Google", uma vez por tag */
+    R.tags.forEach(function (id) {
+      var t = document.createElement('script');
+      t.async = true;
+      t.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(id);
+      document.head.appendChild(t);
+    });
     gtag('js', new Date());
-    if (R.ads) gtag('config', R.ads);
   } else if (ids.length) {
     var s = document.createElement('script');
     s.async = true;
