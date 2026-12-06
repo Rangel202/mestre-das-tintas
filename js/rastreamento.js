@@ -12,7 +12,7 @@ window.RASTREIO = {
   ],
   analytics: '',              // só use se não houver "tags": Google Analytics 4, ex.: 'G-AB12CD34EF'
   ads: 'AW-18614457406',      // conta do Google Ads (usada nas conversões abaixo)
-  conversaoWhatsApp: '',      // rótulo da conversão "Clique no WhatsApp" no Google Ads, ex.: 'AbC-D_efG-h12_34-567'
+  conversaoWhatsApp: 'PUSTCP-zx8YdEL6oiKxF', // conversão "Contato" no Google Ads (clique no WhatsApp)
   conversaoLigacao: ''        // rótulo da conversão "Clique para ligar" no Google Ads
 };
 
